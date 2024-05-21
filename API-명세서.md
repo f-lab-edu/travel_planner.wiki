@@ -1,6 +1,6 @@
 - 1. 여행 일정 생성
     
-    URL : /plans
+    URL : /plans/create
     
     Method : ‘POST’
     
